@@ -1,0 +1,22 @@
+CHALLENGE: Set up an Express+TypeScript environment
+1. Initialise Node project with `npm init -y`
+2. Install `express` as a dependency
+3. Install `typescript` and `@types/express` as dev dependencies
+4. Create and set up tsconfig.json
+   a. Install and extend `@tsconfig/node20`
+   b. Add compiler options: `rootDir` and `outDir`
+
+
+5.Database 
+npm install prisma --save-dev
+npm install @prisma/client
+
+npx prisma init
+
+npm install prisma@prev --save-dev
+npm install @prisma/client@7 @prisma/adapter-pg pg dotenv
+npx prisma@prev init --output ../generated/prisma
+npx prisma generate
+
+6.admin panel
+npm install adminjs @adminjs/express express-formidable
